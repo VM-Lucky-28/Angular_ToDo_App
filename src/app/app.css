@@ -1,0 +1,45 @@
+/* Pending task text color */
+.pending-task {
+  color: #ffd700 !important;
+}
+/* Beautiful NavBar Styling */
+.navbar {
+  background: linear-gradient(90deg, #4e54c8 0%, #8f94fb 100%);
+  padding: 0.7rem 0;
+  box-shadow: 0 2px 8px rgba(78, 84, 200, 0.08);
+  margin-bottom: 2rem;
+}
+
+.navbar-container {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 1.5rem;
+}
+
+.navbar-brand {
+  text-align: center;
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.navbar-links a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 1.5rem;
+  font-size: 1.1rem;
+  font-weight: 500;
+  transition: color 0.2s;
+  padding-bottom: 2px;
+  border-bottom: 2px solid transparent;
+}
+
+.navbar-links a:hover,
+.navbar-links .active-link {
+  color: #ffd700;
+  border-bottom: 2px solid #ffd700;
+}

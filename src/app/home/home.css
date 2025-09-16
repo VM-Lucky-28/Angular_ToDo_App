@@ -1,0 +1,54 @@
+/* Style for completed tasks */
+.completed {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.pending-task {
+  color: #ffc107 !important;
+}
+
+/* Pending button style */
+.pending-btn {
+  color: #fff !important;
+  background: #ffc107 !important;
+  border: none !important;
+  text-decoration: none !important;
+  font-weight: bold;
+  box-shadow: 0 2px 8px 0 rgba(255, 193, 7, 0.1);
+  margin-left: 5px;
+}
+
+/* Delete button style */
+.delete-btn {
+  color: #fff !important;
+  background: #dc3545 !important;
+  border: none !important;
+  text-decoration: none !important;
+  font-weight: bold;
+  box-shadow: 0 2px 8px 0 rgba(220, 53, 69, 0.1);
+  margin-left: 5px;
+}
+/* Completed button turns green when task is completed */
+.completed-btn {
+  color: #fff !important;
+  background: #28a745 !important;
+  border: none !important;
+  text-decoration: none !important;
+  font-weight: bold;
+  box-shadow: 0 2px 8px 0 rgba(40, 167, 69, 0.1);
+}
+
+.task-div{
+    margin: 20px;
+}
+
+.Add-Task{
+    margin-left: 20px;
+    background-color: green;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 4px;
+}

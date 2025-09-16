@@ -1,0 +1,20 @@
+
+
+
+<div class="task-div">
+
+  <input type="text" [(ngModel)]="task" placeholder="Enter Task Name">
+  <button class="Add-Task" (click)="addTask()">Add Task</button>
+
+  @for(task of taskList; track task.id) {
+  <ul>
+    <li [ngClass]="{'completed': task.completed}">
+      {{task.task}}
+      <button class="completed-btn" [disabled]="task.completed" (click)="markCompleted(task.id)">Completed</button>
+      <button class="pending-btn pending-task" [disabled]="!task.completed" (click)="markPending(task.id)">Pending</button>
+      <button class="delete-btn" (click)="deleteTask(task.id)">Delete</button>
+    </li>
+  </ul>
+  }
+
+</div>

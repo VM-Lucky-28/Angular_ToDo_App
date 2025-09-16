@@ -1,0 +1,31 @@
+<nav class="navbar">
+
+  <div class="navbar-container">
+    <div class="navbar-brand">Todo App</div>
+
+  </div>
+  <div class="navbar-links">
+    <a routerLink="home" routerLinkActive="active-link">Home</a>
+    <a routerLink="about" routerLinkActive="active-link">About</a>
+  </div>
+</nav>
+
+<router-outlet></router-outlet>
+
+<div>
+  <!-- 
+  <input type="text" [(ngModel)]="task" placeholder="Enter Task Name">
+  <button (click)="addTask()">Add Task</button>
+
+  @for(task of taskList; track task.id) {
+  <ul>
+    <li [ngClass]="{'completed': task.completed, 'pending-task': !task.completed}">
+      {{task.task}}
+      <button class="completed-btn" [disabled]="task.completed" (click)="markCompleted(task.id)">Completed</button>
+      <button class="pending-btn" [disabled]!="task.completed" (click)="markPending(task.id)">Pending</button>
+      <button class="delete-btn" (click)="deleteTask(task.id)">Delete</button>
+    </li>
+  </ul>
+  } -->
+
+</div>
